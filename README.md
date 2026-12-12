@@ -7,7 +7,8 @@
   <a href="https://scholar.google.com/citations?hl=en&user=ZO3FrU8AAAAJ" target="_blank"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Scholar"></a>
   <a href="https://www.linkedin.com/in/haoyun-tang-262a3a422/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://x.com/haoyun_tan14460" target="_blank"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
-  <a href="https://haoyunt.github.io/Haoyun_Tang_CV.pdf" target="_blank"><img src="https://img.shields.io/badge/CV-2E7D32?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV"></a>
+  <a href="https://haoyunt.github.io/Haoyun_Tang_CV.pdf" target="_blank"><img src="https://img.shields.io/badge/CV%20(EN)-2E7D32?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV"></a>
+  <a href="https://haoyunt.github.io/%E5%94%90%E6%B5%A9%E4%BA%91%E7%AE%80%E5%8E%862026.pdf" target="_blank"><img src="https://img.shields.io/badge/%E7%AE%80%E5%8E%86%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89-C62828?style=for-the-badge&logo=readthedocs&logoColor=white" alt="简历（中文）"></a>
 </p>
 
 I am currently an M.S. student in Applied Mathematics at the School of Mathematics and Statistics, [Xi'an Jiaotong University (XJTU)](https://www.xjtu.edu.cn/). My research focuses on **Embodied AI**, **World Models**, **Robot Manipulation**, **Agentic Robotics**, and **Autonomous Driving** — especially *System 1/System 2* embodied agents that pair a frontier reasoning model with a **World Action Model (WAM)**, and how to pretrain WAMs on unified physical representations that transfer across embodiments.
