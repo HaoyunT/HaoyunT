@@ -11,7 +11,7 @@
   <a href="https://haoyunt.github.io/%E5%94%90%E6%B5%A9%E4%BA%91%E7%AE%80%E5%8E%862026.pdf" target="_blank"><img src="https://img.shields.io/badge/%E7%AE%80%E5%8E%86%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89-C62828?style=for-the-badge&logo=readthedocs&logoColor=white" alt="简历（中文）"></a>
 </p>
 
-I am currently an M.S. student in Applied Mathematics at the School of Mathematics and Statistics, [Xi'an Jiaotong University (XJTU)](https://www.xjtu.edu.cn/). My research focuses on **Embodied AI**, **World Models**, **Robot Manipulation**, **Agentic Robotics**, and **Autonomous Driving** — especially *System 1/System 2* embodied agents that pair a frontier reasoning model with a **World Action Model (WAM)**, how to pretrain WAMs on unified physical representations that transfer across embodiments, and how to turn general-purpose **VLMs into robot controllers** through embodied **mid-training and post-training**.
+I am currently an M.S. student in Applied Mathematics at the School of Mathematics and Statistics, [Xi'an Jiaotong University (XJTU)](https://www.xjtu.edu.cn/). My research focuses on **Embodied AI**, **World Models**, **Robot Manipulation**, **Agentic Robotics**, and **Autonomous Driving** — especially *System 1/System 2* embodied agents that pair a frontier reasoning model with a **World Action Model (WAM)**, how to pretrain WAMs on unified physical representations that transfer across embodiments, and **robot-use agents** — VLMs that operate robots directly through tool calls in an embodied harness, made reliable via **mid-training and post-training**.
 
 Currently, I am an Embodied AI Research Intern at [TuojingAI](https://tuojingai.github.io/), mentored by [Bowen Jing](https://bowen12137.github.io/), and a World Model Research Intern at [Nexus Lab, Peking University](https://bda.pku.edu.cn/), advised by [Bin Chong](https://bda.pku.edu.cn/info/1082/2592.htm). Previously, I interned at [HKU MMLab](https://mmlab.hk/), [LinkerBot Evo Lab](https://www.linkerbot.cn/), [Meituan Autonomous Delivery](https://www.meituan.com/), and [CASIA](http://www.ia.cas.cn/).
 
@@ -44,7 +44,7 @@ Currently, I am an Embodied AI Research Intern at [TuojingAI](https://tuojingai.
 
 ### 🚀 Research Interests
 - **World Action Models & VLA** – latent future prediction, action refinement, cross-embodiment pretraining
-- **VLM-based robot control** – embodied mid-training & post-training that turn general-purpose VLMs into closed-loop robot controllers
+- **VLM robot-use agents** – VLMs operating robots via tool calls / code in an embodied harness, strengthened by mid-training & post-training (e.g., RL in simulation)
 - **Dexterous & real-robot manipulation** – Sim2Real, physics-grounded data, agentic robotics
 - **World models for autonomous driving** – closed-loop safety evaluation, scenario generation, flow-matching planning
 
