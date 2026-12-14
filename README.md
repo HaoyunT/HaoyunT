@@ -13,7 +13,7 @@
 
 I am currently an M.S. student in Applied Mathematics at the School of Mathematics and Statistics, [Xi'an Jiaotong University (XJTU)](https://www.xjtu.edu.cn/), and received my B.S. in Mathematics and Applied Mathematics from [Xinjiang University](https://www.xju.edu.cn/). My research focuses on **Embodied AI**, **World Models**, **Robot Manipulation**, **Agentic Robotics**, and **Autonomous Driving** — especially *System 1/System 2* embodied agents that pair a frontier reasoning model with a **World Action Model (WAM)**, how to pretrain WAMs on unified physical representations that transfer across embodiments, and **robot-use agents** — VLMs that operate robots directly through an embodied harness (calling tools, writing code, or emitting structured actions such as JSON end-effector poses), made reliable and real-time via **mid-training and post-training**.
 
-Previously, I interned at [Nexus Lab, Peking University](https://bda.pku.edu.cn/), [HKU MMLab](https://mmlab.hk/), [LinkerBot Evo Lab](https://www.linkerbot.cn/), [Meituan Autonomous Delivery](https://www.meituan.com/), and the [Institute of Automation, CAS (CASIA)](http://www.ia.cas.cn/).
+Previously, I worked as an independent researcher at [Fangju Research Institute](https://www.astrogrid.world/about) (leading ThinkWAM), and interned at [HKU MMLab](https://mmlab.hk/), [Nexus Lab, Peking University](https://bda.pku.edu.cn/), [LinkerBot Evo Lab](https://www.linkerbot.cn/), [Meituan Autonomous Delivery](https://www.meituan.com/), and the [Institute of Automation, CAS (CASIA)](http://www.ia.cas.cn/).
 
 ---
 
