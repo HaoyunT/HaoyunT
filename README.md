@@ -44,7 +44,7 @@ Previously, I interned at [Nexus Lab, Peking University](https://bda.pku.edu.cn/
 
 ### 🚀 Research Interests
 - **World Action Models & VLA** – latent future prediction, action refinement, cross-embodiment pretraining
-- **VLM robot-use agents** – VLMs operating robots via tool calls, code or structured actions (e.g., JSON poses) in an embodied harness, strengthened by mid-training & post-training (e.g., SFT on demonstrations and RL in simulation)
+- **VLM robot-use agents** – VLMs operating robots via tool calls, code or structured actions (e.g., JSON poses) in an embodied harness, strengthened by mid-training & post-training (e.g., SFT / RL)
 - **Dexterous & real-robot manipulation** – Sim2Real, physics-grounded data, agentic robotics
 - **World models for autonomous driving** – closed-loop safety evaluation, scenario generation, flow-matching planning
 
