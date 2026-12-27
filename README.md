@@ -28,6 +28,7 @@ Previously, I worked as an independent researcher at [Fangju Research Institute]
 - 📄 **2026.05** – [**DriveAnchor**](https://arxiv.org/abs/2606.00519) is available on arXiv, with a [project page](https://driveanchor-meituan.github.io/).
 - 🚀 **2026.03** – Joined [Meituan](https://www.meituan.com/) Autonomous Delivery team, working on motion planning.
 - ✅ **2026.01** – Our paper on reaction-diffusion neural networks has been accepted by **[CNSNS](https://doi.org/10.1016/j.cnsns.2026.109666)**! 🎉
+- 🚀 **2025.11** — Joined [CASIA](http://www.ia.cas.cn/) as an intern, working on reinforcement learning.
 - ✅ **2025.09** – Our paper has been accepted by **[CISC 2025](https://doi.org/10.1007/978-981-95-6813-0_26)**! 🎉
 
 ---
