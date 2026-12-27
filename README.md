@@ -18,7 +18,7 @@ Previously, I worked as an independent researcher at [Fangju Research Institute]
 ---
 
 ### 🔥 Recent News
-- 🚀 **2026.12** – I will join the Li Auto Foundation Model team as a Research Intern.
+- 🚀 **2026.12** – Joined the [Foundation Model team at Li Auto](https://machembodied.com) as a Research Intern.
 - 📄 **2026.12** – [**CounterScene**](https://arxiv.org/abs/2603.21104) is available on arXiv, with [code](https://github.com/TuojingAI/CounterScene)!
 - 📄 **2026.11** – [**CrashDojo**](https://arxiv.org/abs/2611.35682) is available on arXiv, with a [project page](https://crashdojo.github.io/) and [code](https://github.com/HaoyunT/CrashDojo)!
 - 📄 **2026.11** – [**ThinkWAM**: Rethinking Latent Futures for Action Refinement](https://arxiv.org/abs/2611.21258) is available on arXiv, with a [project page](https://thinkwam-project.github.io/) and [code](https://github.com/HaoyunT/ThinkWAM)!
