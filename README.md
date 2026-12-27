@@ -18,9 +18,11 @@ Previously, I worked as an independent researcher at [Fangju Research Institute]
 ---
 
 ### 🔥 Recent News
+- 🚀 **2026.12** – I will join the Li Auto Foundation Model team as a Research Intern.
 - 📄 **2026.12** – [**CounterScene**](https://arxiv.org/abs/2603.21104) is available on arXiv, with [code](https://github.com/TuojingAI/CounterScene)!
 - 📄 **2026.11** – [**CrashDojo**](https://arxiv.org/abs/2611.35682) is available on arXiv, with a [project page](https://crashdojo.github.io/) and [code](https://github.com/HaoyunT/CrashDojo)!
 - 📄 **2026.11** – [**ThinkWAM**: Rethinking Latent Futures for Action Refinement](https://arxiv.org/abs/2611.21258) is available on arXiv, with a [project page](https://thinkwam-project.github.io/) and [code](https://github.com/HaoyunT/ThinkWAM)!
+- 📄 **2026.10** – Our paper [**HaM-World**](https://github.com/HaoyunT/HaM_World) was cited by Yann LeCun et al. in [LeHami](https://arxiv.org/abs/2610.15267).
 - ✅ **2026.09** – [**HaM-World**](https://github.com/HaoyunT/HaM_World) has been accepted by **[NeurIPS 2026](https://neurips.cc/)**! 🎉
 - 🚀 **2026.06** – Joined [LinkerBot (灵心巧手) Evo Lab](https://www.linkerbot.cn/), working on dexterous manipulation.
 - 📄 **2026.05** – [**DriveAnchor**](https://arxiv.org/abs/2606.00519) is available on arXiv, with a [project page](https://driveanchor-meituan.github.io/).
